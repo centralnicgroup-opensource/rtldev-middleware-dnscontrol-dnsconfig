@@ -59,7 +59,7 @@
     // There is no package.json or composer.json here, so the generic dependency
     // install has nothing to do -- post-create.sh below is this repository's
     // whole dependency story.
-    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:2": {
+    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:3": {
       "installProjectDependencies": false
     }
   },
