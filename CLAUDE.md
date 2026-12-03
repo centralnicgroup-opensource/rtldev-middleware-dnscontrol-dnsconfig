@@ -58,7 +58,7 @@ bash tests/finalize_dev.sh        # go vet, go fmt, go generate, go mod tidy in 
 - **The CI image is the devcontainer**, built through `devcontainers/ci` so the Features are
   applied — a plain `docker build` of `.devcontainer/Dockerfile` is a bare base image.
 - **Devcontainer:** the frame is in `.devcontainer/`; the shared behaviour comes from the
-  `devbase` devcontainer Feature (`devbase:2`) and Go from the `go` Feature. Never fork
+  `devbase` devcontainer Feature (`devbase:3`) and Go from the `go` Feature. Never fork
   devbase's scripts here — repository-specific setup goes in `.devcontainer/post-create.sh`.
 
 ## Git Conventions
